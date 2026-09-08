@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="DesafioMatematico.ResultadoPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Resultado">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="20"
+            VerticalOptions="Center">
+
+            <Label
+                Text="🏆"
+                FontSize="60"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="FIM DO JOGO!"
+                FontSize="30"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label
+                x:Name="LblPontuacaoFinal"
+                Text="Pontuação: 0"
+                FontSize="26"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label
+                x:Name="LblAcertos"
+                Text="Acertos: 0"
+                FontSize="20"
+                HorizontalOptions="Center" />
+
+            <Label
+                x:Name="LblErros"
+                Text="Erros: 0"
+                FontSize="20"
+                HorizontalOptions="Center" />
+
+            <Label
+                x:Name="LblClassificacao"
+                Text="Classificação"
+                FontSize="24"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                Margin="0,20,0,20" />
+
+            <Button
+                Text="NOVA PARTIDA"
+                FontSize="20"
+                FontAttributes="Bold"
+                HeightRequest="60"
+                Clicked="BtnNovaPartida_Clicked" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="DesafioMatematico.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="20"
+            VerticalOptions="Center">
+
+            <Label
+                Text="DESAFIO MATEMÁTICO"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center" />
+
+            <Label
+                Text="Escolha a operação e a dificuldade"
+                FontSize="18"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center" />
+
+            <Label
+                Text="Escolha a operação:"
+                FontSize="20"
+                FontAttributes="Bold"
+                Margin="0,20,0,0" />
+
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                Spacing="10">
+
+                <Button
+                    x:Name="BtnAdicao"
+                    Text="+"
+                    FontSize="24"
+                    WidthRequest="60"
+                    HeightRequest="60"
+                    Clicked="BtnAdicao_Clicked" />
+
+                <Button
+                    x:Name="BtnSubtracao"
+                    Text="-"
+                    FontSize="24"
+                    WidthRequest="60"
+                    HeightRequest="60"
+                    Clicked="BtnSubtracao_Clicked" />
+
+                <Button
+                    x:Name="BtnMultiplicacao"
+                    Text="x"
+                    FontSize="24"
+                    WidthRequest="60"
+                    HeightRequest="60"
+                    Clicked="BtnMultiplicacao_Clicked" />
+
+                <Button
+                    x:Name="BtnDivisao"
+                    Text="/"
+                    FontSize="24"
+                    WidthRequest="60"
+                    HeightRequest="60"
+                    Clicked="BtnDivisao_Clicked" />
+
+            </HorizontalStackLayout>
+
+            <Label
+                Text="Escolha a dificuldade:"
+                FontSize="20"
+                FontAttributes="Bold"
+                Margin="0,20,0,0" />
+
+            <RadioButton
+                x:Name="RbFacil"
+                GroupName="Dificuldade">
+
+                <RadioButton.Content>
+                    <Label Text="Fácil (1 - 10)" />
+                </RadioButton.Content>
+
+            </RadioButton>
+
+            <RadioButton
+                x:Name="RbMedio"
+                GroupName="Dificuldade">
+
+                <RadioButton.Content>
+                    <Label Text="Médio (1 - 50)" />
+                </RadioButton.Content>
+
+            </RadioButton>
+
+            <RadioButton
+                x:Name="RbDificil"
+                GroupName="Dificuldade">
+
+                <RadioButton.Content>
+                    <Label Text="Difícil (1 - 100)" />
+                </RadioButton.Content>
+
+            </RadioButton>
+
+            <Button
+                x:Name="BtnComecar"
+                Text="COMEÇAR"
+                FontSize="20"
+                FontAttributes="Bold"
+                HeightRequest="60"
+                Margin="0,20,0,0"
+                Clicked="BtnComecar_Clicked" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

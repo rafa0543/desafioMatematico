@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="DesafioMatematico.JogoPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Desafio Matemático">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="20">
+
+           
+            <Label
+                Text="DESAFIO MATEMÁTICO"
+                FontSize="26"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+           
+
+            <Label
+                x:Name="LblQuestao"
+                Text="Questão 1 de 10"
+                FontSize="20"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <ProgressBar
+                x:Name="BarraProgresso"
+                Progress="0.1"
+                HeightRequest="10" />
+
+
+
+            <Label
+                x:Name="LblTimer"
+                Text="Tempo: 30s"
+                FontSize="20"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />   
+
+            <ProgressBar
+                x:Name="BarraTempo"
+                Progress="1"
+                HeightRequest="15" />
+           
+
+            <Frame
+                Padding="20"
+                Margin="0,20,0,10">
+
+                <Label
+                    x:Name="LblPergunta"
+                    Text="5 + 3 = ?"
+                    FontSize="40"
+                    FontAttributes="Bold"
+                    HorizontalOptions="Center"
+                    HorizontalTextAlignment="Center" />
+
+            </Frame>
+
+            
+
+            <Label
+                Text="Digite sua resposta:"
+                FontSize="18"
+                FontAttributes="Bold" />
+
+            <Entry
+                x:Name="TxtResposta"
+                Placeholder="Digite apenas números"
+                Keyboard="Numeric"
+                FontSize="24"
+                HorizontalTextAlignment="Center" />
+
+          
+
+            <Label
+                x:Name="LblFeedback"
+                Text=""
+                FontSize="18"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center" />
+
+            
+
+            <Button
+                x:Name="BtnResponder"
+                Text="RESPONDER"
+                FontSize="20"
+                FontAttributes="Bold"
+                HeightRequest="60"
+                Clicked="BtnResponder_Clicked" />
+
+         
+            <Label
+                x:Name="LblPontuacao"
+                Text="Pontuação: 0"
+                FontSize="20"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
